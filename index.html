@@ -60,7 +60,7 @@ const ico=(k,r=0)=>`<svg viewBox="0 0 24 24" aria-hidden="true" style="transform
 const put=(e,[x,y])=>{e.style.left=(x-40)/7.3+'%';e.style.top=(y-60)/3.3+'%'};
 document.querySelectorAll('.pt').forEach(e=>put(e,P[e.dataset.p]));
 // Check-ins, one per step, as UTC times, e.g. '2026-12-23T20:05Z'. null = not there yet.
-const TIMES=['2026-12-23T19:19Z','2026-12-23T20:38Z','2026-12-24T04:22Z','2026-12-24T08:11Z',null,null];
+const TIMES=['2026-12-23T19:19Z','2026-12-23T20:38Z','2026-12-24T04:22Z','2026-12-24T08:11Z','2026-12-24T11:32Z',null];
 const T=TIMES.map(t=>t&&Date.parse(t)),ready=true,edit=false;
 const fmt=(ms,z)=>new Intl.DateTimeFormat('en-US',{timeZone:z,month:'short',day:'numeric'}).format(ms);
 const clock=(ms,z)=>wall(ms,z).slice(11);
